@@ -46,8 +46,8 @@ These links include related OWASP project and community resources.
 Some of these pages may include historical material and should be read according to this status shown below.
 
   - [Threat Modeling in OWASP Security Culture](https://owasp.org/www-project-security-culture/v10/6-Threat_Modelling/)
-  - [Threat Modeling in OWASP Community Pages](https://owasp.org/www-community/Threat_Modeling)
-  - [Threat Modeling Process in OWASP Community Pages (historical)](https://owasp.org/www-community/Threat_Modeling_Process)
+  - [Threat Modeling in OWASP Community Pages](https://community.owasp.org/Threat_Modeling)
+  - [Threat Modeling Process in OWASP Community Pages (historical)](https://community.owasp.org/Threat_Modeling_Process)
   - [Threat Modeling at the OWASP DevSecOps Guideline Project](https://owasp.org/www-project-devsecops-guideline/latest/00b-Threat-modeling)
 
 
@@ -57,9 +57,9 @@ Some of these pages may include historical material and should be read according
 ## Additional References
 
   - [Adam Shostack - "Threat Modeling: Designing for Security"](https://shostack.org/books/threat-modeling-book)
-  - [Tony Uceda-Velez - "Risk Centric Threat Modeling: Process for Attack Simulation and Threat Analysis"](https://versprite.com/author/tony-ucedavelez/)
-  - [Brook Schoenfield - "Securing Systems: Applied Security Architecture and Threat Modeling"](http://brookschoenfield.com/?page_id=245)
+  - [Tony Uceda-Velez - "Risk Centric Threat Modeling: Process for Attack Simulation and Threat Analysis"](https://www.wiley.com/en-us/Risk+Centric+Threat+Modeling:+Process+for+Attack+Simulation+and+Threat+Analysis-p-9780470500965)
+  - [Brook Schoenfield - "Securing Systems: Applied Security Architecture and Threat Modeling"](https://brookschoenfield.com/?page_id=245)
   - [Microsoft's Security Development Process](https://www.microsoft.com/en-us/securityengineering/sdl)
   - [Microsoft Threat Modeling & Tool](https://www.microsoft.com/en-us/securityengineering/sdl/threatmodeling)
-  - [SAFECode - "Tactical Threat Modeling"](https://safecode.org/tactical-threat-modeling/)
+  - [SAFECode - "Tactical Threat Modeling"](https://safecode.org/resource-secure-development-practices/tactical-threat-modeling/)
   - [Matt Coles & Izar Tarandach - "Threat Modeling: A Practical Guide For Development Teams"](https://threatmodeling.dev)
