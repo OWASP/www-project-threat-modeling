@@ -1,13 +1,11 @@
 ---
 
-title: ai-tm
+title: AI and Agentic Threat Modeling
 displaytext: AI and Agentic Threat Modeling
 layout: col-sidebar
 tags: threatmodeling
 
 ---
-
-## AI and Agentic Threat Modeling
 
 This page extends the "When to Threat Model" guidance on the [Application Threat Modeling tab][apptm] for AI components. It assumes you are already familiar with the general threat modeling process described there.
 
