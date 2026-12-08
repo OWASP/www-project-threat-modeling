@@ -1,8 +1,8 @@
 ## Threat Modeling Project
 
-OWASP is well-known for providing quality and comprehensive information to the developers and others worldwide.
-Our goal as leaders of the Threat Modeling Project is to build a functional “umbrella” project
-where differing views on threat modeling can coexist, drawing from and supporting the threat modeling community
+Threat modeling is a set of structured techniques for anticipating problems (threats) to systems. 
+
+The goal of the Threat Modeling Project is to build a functional “umbrella” project where newcomers can quickly find consensus advice, and where differing views on threat modeling can coexist, drawing from and supporting the threat modeling community
 with clear, consistent, practical guidance and capabilities.
 
 We wish to foster a community that enables people to learn, share and
