@@ -11,7 +11,7 @@ tags: threatmodeling
 
 ## Application Threat Modeling
 
-Threat modeling works to identify, communicate, and understand threats and mitigations within the context of protecting something of value.
+Threat modeling works to identify, communicate, and understand threats and mitigations within the context of protecting something of value. The output of threat modeling work is often a threat model document, but threat modeling often leads to designs and/or non-threat model documents being updated.
 
 Threat modeling can be applied to a wide range of things, including software, applications, systems, networks, distributed systems, things
 in the Internet of things, business processes, etc. There are very few technical products which cannot be threat modeled; more or less
@@ -20,7 +20,7 @@ preferably early - so that the findings can inform the design.
 
 ### What
 
-Most of the time, a threat model includes:
+Most of the time, a threat model document includes:
 
 - A description / design / model of what you’re worried about
 - A list of assumptions that can be checked or challenged in the future as the threat landscape changes

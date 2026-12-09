@@ -11,6 +11,8 @@ tags: threatmodeling
 
 ## Overview
 
+Threat modeling is a set of techniques to anticipate threats to systems. The project seeks to provide a good starting point for those new to threat modeling (see the methodologies tab above). 
+
 The term "Threat Modeling" has become quite popular. The "[State Of Threat Modeling Report](https://www.threatmodelingconnect.com/state-of-threat-modeling-2024-25)" points at a robust and improving practice across companies and enterprises of all sizes, embracing a growing number of tools and methodologies.
 
 In 2020, a group of threat modeling practitioners, researchers and authors got together to write the [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) in order to "...share a distilled version of our collective threat modeling knowledge in a way that should inform, educate, and inspire other practitioners to adopt threat modeling as well as improve security and privacy during development". The Manifesto contains values and principles connected to the practice and adoption of Threat Modeling, as well as identified patterns and anti-patterns to facilitate it.
